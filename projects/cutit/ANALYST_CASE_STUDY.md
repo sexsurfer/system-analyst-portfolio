@@ -4,7 +4,7 @@
 
 **Rustam Gilimshin**  
 Fullstack / Системный аналитик | 4+ лет опыта  
-📧 gilimshin@gmail.com | 📱 +7 (977) 838-6937 | Telegram: @rgway  
+📧 gilimshin@gmail.com · Telegram: [@rgway](https://t.me/rgway)  
 📍 Москва | Готов к удалёнке и гибриду
 
 ---
@@ -212,7 +212,7 @@ Fullstack / Системный аналитик | 4+ лет опыта
 ## Контакты
 
 📧 **Email:** gilimshin@gmail.com  
-📱 **Телефон:** +7 (977) 838-6937  
+📧 gilimshin@gmail.com · Telegram: [@rgway](https://t.me/rgway)
 💬 **Telegram:** https://t.me/rgway  
 🔗 **GitHub проект:** https://github.com/[your-repo]/cutit  
 📍 **Город:** Москва  

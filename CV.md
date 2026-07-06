@@ -7,9 +7,8 @@
 | | |
 |---|---|
 | **Email** | gilimshin@gmail.com |
-| **Телефон** | +7 (977) 838-69-37 |
 | **Telegram** | [@rgway](https://t.me/rgway) |
-| **Портфолио** | [GitHub](https://github.com/sexsurfer/system-analyst-portfolio) · [артефакты](./attachments/) · [сайт](https://sexsurfer.github.io/system-analyst-portfolio/) |
+| **Портфолио** | [GitHub](https://github.com/sexsurfer/system-analyst-portfolio) · [артефакты](./attachments/) |
 
 ---
 
