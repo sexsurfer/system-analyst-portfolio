@@ -8,7 +8,7 @@
 |---|---|
 | **Email** | gilimshin@gmail.com |
 | **Telegram** | [@rgway](https://t.me/rgway) |
-| **Портфолио** | [GitHub](https://github.com/sexsurfer/system-analyst-portfolio) · [артефакты](./attachments/) |
+| **Портфолио** | [GitHub](https://github.com/gilimshin/system-analyst-portfolio) · [артефакты](./attachments/) |
 
 ---
 
@@ -145,5 +145,5 @@
 
 ## Дополнительно
 
-- Пакет артефактов: [ZIP](https://github.com/sexsurfer/system-analyst-portfolio/raw/main/attachments/CV_Rustam_Gilimshin_Package.zip) · [репозиторий](https://github.com/sexsurfer/system-analyst-portfolio)
+- Пакет артефактов: [ZIP](https://github.com/gilimshin/system-analyst-portfolio/raw/main/attachments/CV_Rustam_Gilimshin_Package.zip) · [репозиторий](https://github.com/gilimshin/system-analyst-portfolio)
 - Готовность к гибридному формату
