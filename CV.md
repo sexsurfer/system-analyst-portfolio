@@ -9,7 +9,7 @@
 | **Email** | gilimshin@gmail.com |
 | **Телефон** | +7 (977) 838-69-37 |
 | **Telegram** | [@rgway](https://t.me/rgway) |
-| **Портфолио** | [GitHub](https://github.com/rgway/system-analyst-portfolio) · [артефакты](./attachments/) |
+| **Портфолио** | [GitHub](https://github.com/sexsurfer/system-analyst-portfolio) · [артефакты](./attachments/) · [сайт](https://sexsurfer.github.io/system-analyst-portfolio/) |
 
 ---
 
@@ -146,5 +146,5 @@
 
 ## Дополнительно
 
-- Пакет артефактов к резюме: `attachments/CV_Rustam_Gilimshin_Package.zip`
+- Пакет артефактов: [ZIP](https://github.com/sexsurfer/system-analyst-portfolio/raw/main/attachments/CV_Rustam_Gilimshin_Package.zip) · [репозиторий](https://github.com/sexsurfer/system-analyst-portfolio)
 - Готовность к гибридному формату

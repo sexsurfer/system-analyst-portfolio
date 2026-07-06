@@ -24,10 +24,9 @@
 
 ## Как отправить
 
-1. **ZIP (готово):** `attachments/CV_Rustam_Gilimshin_Package.zip` — CV + все артефакты
-2. **Вручную:** упакуйте `CV.md` + файлы `01`–`03` (минимум) или `01`–`08` (полный)
-3. **GitHub:** ссылка на `src/app/cv/resume-portfolio/`
-4. **На интервью:** `../artifacts/ecommerce/SLIDE_ARTIFACT_MAP.md` как навигатор
+1. **ZIP (готово):** [CV_Rustam_Gilimshin_Package.zip](https://github.com/sexsurfer/system-analyst-portfolio/raw/main/attachments/CV_Rustam_Gilimshin_Package.zip)
+2. **Репозиторий:** https://github.com/sexsurfer/system-analyst-portfolio
+3. **Сайт:** https://sexsurfer.github.io/system-analyst-portfolio/
 
 ## Полный кейс
 

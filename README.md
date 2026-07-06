@@ -4,6 +4,9 @@
 
 **Контакты:** gilimshin@gmail.com · +7 (977) 838-69-37 · [@rgway](https://t.me/rgway)
 
+**Репозиторий:** https://github.com/sexsurfer/system-analyst-portfolio  
+**Сайт:** https://sexsurfer.github.io/system-analyst-portfolio/
+
 ---
 
 ## Быстрый старт для рекрутера

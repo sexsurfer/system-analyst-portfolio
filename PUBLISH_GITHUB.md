@@ -40,5 +40,5 @@ git push
 После создания репозитория обновите строку «Портфолио» в `CV.md`:
 
 ```
-https://github.com/<username>/system-analyst-portfolio
+https://github.com/sexsurfer/system-analyst-portfolio
 ```
